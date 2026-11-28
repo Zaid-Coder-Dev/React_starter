@@ -1,0 +1,48 @@
+.search-filter {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #fffdf8;
+    border: 1px solid #e8ddcc;
+    border-radius: 10px;
+    padding: 15px;
+}
+
+.filter-buttons {
+    display: flex;
+    gap: 5px;
+    white-space: nowrap;
+}
+
+.filter-buttons button {
+    padding: 8px 12px;
+    border: none;
+    border-radius: 20px;
+    background: #f5efe5;
+    color: #49372f;
+    cursor: pointer;
+}
+
+.filter-buttons button:first-child {
+    background: #8050a5;
+    color: white;
+}
+
+.search-bar {
+    flex: 1;
+}
+
+.search-bar input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 9px;
+    border: 1px solid #e8ddcc;
+    border-radius: 5px;
+}
+
+.order select {
+    padding: 9px;
+    border: 1px solid #e8ddcc;
+    border-radius: 5px;
+    background: white;
+}

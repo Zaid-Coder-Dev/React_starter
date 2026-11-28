@@ -1,0 +1,21 @@
+.stat-card {
+    background: #fffdf8;
+    border: 1px solid #e8ddcc;
+    border-radius: 8px;
+    padding: 10px;
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.value {
+    color: #8050a5;
+    font-size: 25px;
+    font-weight: bold;
+    margin: 0;
+}
+
+.label {
+    color: #8b7868;
+    margin: 0;
+}

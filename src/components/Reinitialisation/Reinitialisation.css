@@ -1,0 +1,31 @@
+.reset-card {
+    background: #fffdf8;
+    border: 1px solid #e8ddcc;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.reset-card h4 {
+    color: #8050a5;
+}
+
+hr {margin: 5px 0 5px 0}
+.reset-card hr {
+    border: none;
+    border-top: 1px dashed #e8ddcc;
+}
+
+.reset-card p {
+    color: #8b7868;
+    font-size: 13px;
+}
+
+.reset-card button {
+    margin-top: 10px;
+    background: #8050a5;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 10px;
+    cursor: pointer;
+}

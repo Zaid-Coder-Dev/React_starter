@@ -1,0 +1,71 @@
+.form {
+    background: #fffdf8;
+    border: 1px solid #e8ddcc;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.form hr {
+    border: none;
+    border-top: 1px dashed #e8ddcc;
+    margin: 15px 0;
+}
+
+.form_title {
+    color: #8050a5;
+    font-family: Georgia, serif;
+}
+
+.input {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+    gap: 5px;
+}
+
+.input label {
+    color: #49372f;
+    font-size: 13px;
+}
+
+.input input,
+.input select {
+    padding: 10px;
+    border: 1px solid #e8ddcc;
+    border-radius: 5px;
+    background: white;
+}
+
+.input button {
+    background: #8050a5;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.input input[type="file"] {
+    padding: 8px;
+    border: 1px dashed #c9b8a5;
+    border-radius: 6px;
+    background: #faf7f2;
+    color: #49372f;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.input input[type="file"]::file-selector-button {
+    background: #8050a5;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 5px;
+    margin-right: 10px;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.input input[type="file"]::file-selector-button:hover {
+    background: #684087;
+}

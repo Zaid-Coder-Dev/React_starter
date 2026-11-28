@@ -1,0 +1,60 @@
+.potion-card {
+    background: #fffdf8;
+    border: 1px solid #e8ddcc;
+    border-radius: 10px;
+    padding: 15px;
+}
+
+.potion-image {
+    height: 150px;
+    background: #f5efe5;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.potion-image img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+
+.potion-info h3 {
+    color: #49372f;
+    font-family: Georgia, serif;
+    font-size: 17px;
+}
+
+.potion-info p {
+    color: #8b7868;
+    font-size: 13px;
+}
+
+.potion-info span {
+    background: #f5efe5;
+    color: #8050a5;
+    padding: 4px 8px;
+    border-radius: 5px;
+    font-size: 12px;
+}
+
+.potion-info h4 {
+    color: #c49a45;
+    margin-top: 12px;
+}
+
+.potion-actions {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 12px;
+}
+
+.potion-actions button {
+    border: 1px solid #e8ddcc;
+    background: white;
+    padding: 7px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+}
