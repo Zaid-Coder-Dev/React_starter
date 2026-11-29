@@ -1,0 +1,132 @@
+.auth-page {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background: white;
+}
+.auth-visual {
+  background: radial-gradient(circle at 70% 30%, #1d6545, #071b16 65%);
+  color: white;
+  padding: 55px;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.auth-mark {
+  font-weight: 1000;
+  font-size: 24px;
+  letter-spacing: 1px;
+}
+.auth-mark span {
+  color: #9ee6b2;
+  margin-left: 5px;
+}
+.auth-visual > p {
+  font-size: clamp(35px, 5vw, 65px);
+  font-weight: 1000;
+  line-height: 1.05;
+  letter-spacing: -2px;
+  z-index: 1;
+}
+.pitch-lines {
+  position: absolute;
+  width: 480px;
+  height: 480px;
+  border: 2px solid #ffffff35;
+  border-radius: 50%;
+  right: -100px;
+  bottom: -180px;
+}
+.pitch-lines:before {
+  content: "";
+  position: absolute;
+  width: 220px;
+  height: 220px;
+  border: 2px solid #ffffff35;
+  border-radius: 50%;
+  top: 128px;
+  left: 128px;
+}
+.auth-panel {
+  width: min(460px, 85%);
+  margin: auto;
+  padding: 45px 0;
+}
+.auth-panel h1 {
+  font-size: 42px;
+  margin: 12px 0;
+}
+.auth-sub {
+  color: #758078;
+  margin-bottom: 30px;
+}
+.auth-panel form {
+  display: grid;
+  gap: 18px;
+}
+.auth-panel label {
+  display: grid;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 800;
+}
+.auth-panel input {
+  padding: 14px;
+  border: 1px solid #dce5df;
+  border-radius: 8px;
+  font: inherit;
+}
+.auth-panel input:focus {
+  outline: 2px solid #9ee6b2;
+  border-color: transparent;
+}
+.auth-panel .primary-btn {
+  width: 100%;
+  padding: 15px;
+}
+.auth-switch {
+  font-size: 13px;
+  color: #758078;
+  margin-top: 22px;
+}
+.auth-switch a {
+  color: #286442;
+  font-weight: 800;
+}
+.auth-error {
+  color: #c43e3e;
+  font-size: 13px;
+}
+.register-form {
+  grid-template-columns: 1fr 1fr !important;
+}
+.register-form label:nth-child(5),
+.register-form label:nth-child(6),
+.register-form .auth-error,
+.register-form .primary-btn {
+  grid-column: 1/-1;
+}
+@media (max-width: 760px) {
+  .auth-page {
+    grid-template-columns: 1fr;
+  }
+  .auth-visual {
+    min-height: 230px;
+    padding: 25px;
+  }
+  .auth-visual > p {
+    font-size: 34px;
+    margin: 25px 0;
+  }
+  .auth-panel {
+    padding: 35px 0;
+  }
+  .register-form {
+    grid-template-columns: 1fr !important;
+  }
+  .register-form label {
+    grid-column: 1/-1;
+  }
+}

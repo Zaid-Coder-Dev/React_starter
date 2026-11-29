@@ -1,0 +1,19 @@
+.match-card {
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 15px;
+}
+.match-card h3 {
+  margin-top: 0;
+}
+.match-card p {
+  margin: 4px 0;
+}
+.match-card .score {
+  font-size: 24px;
+  font-weight: bold;
+}
+.match-card .btn {
+  margin-top: 10px;
+}

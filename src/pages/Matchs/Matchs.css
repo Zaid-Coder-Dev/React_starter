@@ -1,0 +1,78 @@
+.teams-box {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+.team-side {
+  background: #f4f8f5;
+  border-radius: 14px;
+  padding: 20px;
+}
+.team-side h2 {
+  margin: 8px 0;
+  font-size: 20px;
+}
+.team-side a {
+  text-decoration: none;
+}
+.team-score {
+  font-size: 44px;
+  font-weight: 900;
+  margin: 6px 0;
+  color: #0b3023;
+}
+.team-side .muted {
+  color: #718078;
+  font-size: 13px;
+}
+
+.scorers-box {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-size: 13px;
+  color: #263a30;
+}
+.scorers-add {
+  display: flex;
+  gap: 8px;
+}
+.scorers-add select {
+  flex: 1;
+}
+.scorers-add button {
+  border: 0;
+  background: #0b3023;
+  color: white;
+  border-radius: 8px;
+  padding: 0 14px;
+  font-weight: 800;
+  cursor: pointer;
+}
+.scorers-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.scorers-list span {
+  background: #e8f6ed;
+  color: #245e3d;
+  border-radius: 20px;
+  padding: 6px 10px;
+  font-size: 12px;
+  font-weight: 700;
+}
+.scorers-list button {
+  border: 0;
+  background: none;
+  color: #b64b4b;
+  font-weight: 900;
+  cursor: pointer;
+}
+
+@media (max-width: 600px) {
+  .teams-box {
+    grid-template-columns: 1fr;
+  }
+}

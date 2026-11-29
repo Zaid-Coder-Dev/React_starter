@@ -1,0 +1,15 @@
+.league-card {
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 15px;
+}
+.league-card h3 {
+  margin-top: 0;
+}
+.league-card p {
+  margin: 4px 0;
+}
+.league-card .btn {
+  margin-top: 10px;
+}

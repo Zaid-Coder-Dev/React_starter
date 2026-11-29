@@ -1,0 +1,103 @@
+.form-page {
+  max-width: 850px;
+  margin: 45px auto;
+  padding: 0 22px;
+}
+
+.back-link {
+  border: 0;
+  background: none;
+  color: #376b4c;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.form-heading {
+  margin: 28px 0;
+}
+
+.form-heading p,
+.eyebrow {
+  font-size: 11px;
+  letter-spacing: 2px;
+  color: #6a9a7a;
+  font-weight: 900;
+}
+
+.form-heading h1 {
+  font-size: 36px;
+  margin: 8px 0;
+}
+
+.entity-form {
+  background: white;
+  border: 1px solid #e5ece7;
+  border-radius: 16px;
+  padding: 28px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  box-shadow: 0 12px 35px #0920160b;
+}
+
+.entity-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 800;
+  color: #263a30;
+}
+
+.entity-form input,
+.entity-form select {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #dce5df;
+  border-radius: 8px;
+  background: #fbfdfb;
+  font: inherit;
+  color: #14251c;
+}
+
+.entity-form input:focus,
+.entity-form select:focus {
+  outline: 2px solid #9ee6b2;
+  border-color: transparent;
+}
+
+.entity-form .primary-btn,
+.entity-form .hint,
+.entity-form .form-error {
+  grid-column: 1/-1;
+}
+
+.hint {
+  font-size: 13px;
+  color: #69786f;
+}
+
+.form-error {
+  color: #c23b3b;
+}
+
+.primary-btn {
+  border: 0;
+  background: #0b3023;
+  color: white;
+  padding: 14px 18px;
+  border-radius: 8px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+@media (max-width: 600px) {
+  .entity-form {
+    grid-template-columns: 1fr;
+    padding: 18px;
+  }
+
+  .form-heading h1 {
+    font-size: 28px;
+  }
+}
