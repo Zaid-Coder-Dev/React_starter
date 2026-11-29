@@ -16,7 +16,7 @@
 }
 .subline,
 .muted {
-  color: #718078;
+  color: #6b7694;
   font-size: 13px;
 }
 .filters {
@@ -28,7 +28,7 @@
 .filters input,
 .filters select {
   padding: 12px 14px;
-  border: 1px solid #dce5df;
+  border: 1px solid #d5ddef;
   border-radius: 8px;
   background: white;
   min-width: 190px;
@@ -40,10 +40,80 @@
 }
 .entity-card {
   background: white;
-  border: 1px solid #e3ebe5;
+  border: 1px solid #dfe5f3;
   border-radius: 14px;
   padding: 22px;
-  box-shadow: 0 10px 30px #0b28180a;
+  box-shadow: 0 10px 30px #0a1f5c0a;
+  display: flex;
+  flex-direction: column;
+  transition: 0.2s;
+}
+.entity-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 36px #0a1f5c22;
+}
+.center-card {
+  align-items: center;
+  text-align: center;
+}
+.center-text {
+  text-align: center;
+}
+.player-card {
+  padding: 0;
+  overflow: hidden;
+}
+.player-card-body {
+  padding: 18px 20px 20px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+.player-card-body h3 {
+  margin: 10px 0 4px;
+}
+.match-row {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 10px;
+  margin: 18px 0 10px;
+}
+.match-team {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  text-align: center;
+  font-size: 14px;
+}
+.match-score b {
+  font-size: 26px;
+  color: #0a2a6e;
+  white-space: nowrap;
+}
+.match-score b.vs {
+  font-size: 14px;
+  color: #8a94b0;
+}
+.match-header {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 16px;
+  margin: 18px 0 28px;
+  padding: 26px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #f0f4fc, #e1e9f8);
+}
+.match-header .match-team strong {
+  font-size: 18px;
+}
+.match-big-score {
+  font-size: 44px;
+  font-weight: 900;
+  color: #0a2a6e;
+  white-space: nowrap;
 }
 .entity-card h3 {
   font-size: 19px;
@@ -60,28 +130,42 @@
   font-size: 10px;
   text-transform: uppercase;
   letter-spacing: 1px;
-  color: #34734d;
-  background: #e8f6ed;
+  color: #1b3a8a;
+  background: #fdf3cf;
   border-radius: 30px;
   padding: 6px 10px;
   font-weight: 900;
 }
 .vs {
   font-size: 11px;
-  color: #7a8c81;
+  color: #8a94b0;
 }
 .card-actions {
   display: flex;
   gap: 14px;
-  border-top: 1px solid #edf1ee;
+  border-top: 1px solid #e8ecf6;
   padding-top: 14px;
-  margin-top: 18px;
+  margin-top: auto;
+  width: 100%;
   flex-wrap: wrap;
+}
+.entity-card > .card-tag {
+  align-self: flex-start;
+}
+.center-card > .card-tag {
+  align-self: center;
+  margin-bottom: 16px;
+}
+.center-card > .card-actions {
+  justify-content: center;
+}
+.center-card .muted {
+  margin: 0 0 12px;
 }
 .card-actions a,
 .card-actions button {
   font-size: 12px;
-  color: #245e3d;
+  color: #1b3a8a;
   text-decoration: none;
   border: 0;
   background: none;
@@ -94,7 +178,7 @@
 }
 .empty {
   padding: 35px;
-  color: #738078;
+  color: #6b7694;
 }
 @media (max-width: 900px) {
   .entity-grid {
@@ -130,13 +214,13 @@
 }
 .entity-form {
   background: white;
-  border: 1px solid #e5ece7;
+  border: 1px solid #dfe5f3;
   border-radius: 16px;
   padding: 28px;
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 18px;
-  box-shadow: 0 12px 35px #0920160b;
+  box-shadow: 0 12px 35px #0a1f5c0b;
 }
 .entity-form label {
   display: flex;
@@ -144,21 +228,21 @@
   gap: 8px;
   font-size: 13px;
   font-weight: 800;
-  color: #263a30;
+  color: #1d2a52;
 }
 .entity-form input,
 .entity-form select {
   width: 100%;
   padding: 13px;
-  border: 1px solid #dce5df;
+  border: 1px solid #d5ddef;
   border-radius: 8px;
-  background: #fbfdfb;
+  background: #fafbff;
   font: inherit;
-  color: #14251c;
+  color: #0c1a3d;
 }
 .entity-form input:focus,
 .entity-form select:focus {
-  outline: 2px solid #9ee6b2;
+  outline: 2px solid #f2c94c;
   border-color: transparent;
 }
 .entity-form .primary-btn,
@@ -168,7 +252,7 @@
 }
 .hint {
   font-size: 13px;
-  color: #69786f;
+  color: #6b7694;
 }
 .form-error {
   color: #c23b3b;
@@ -189,11 +273,11 @@
 }
 .detail-card {
   background: white;
-  border: 1px solid #e4ece6;
+  border: 1px solid #dfe5f3;
   border-radius: 18px;
   padding: 32px;
   margin-top: 25px;
-  box-shadow: 0 15px 45px #0b28180a;
+  box-shadow: 0 15px 45px #0a1f5c0a;
 }
 .detail-title {
   display: flex;
@@ -201,7 +285,8 @@
   gap: 16px;
   margin: 12px 0 28px;
 }
-.detail-title span {
+.detail-title .club-logo,
+.detail-title .player-photo {
   font-size: 38px;
 }
 .detail-title h1 {
@@ -216,13 +301,13 @@
 }
 .detail-field {
   padding: 16px 0;
-  border-bottom: 1px solid #edf1ee;
+  border-bottom: 1px solid #e8ecf6;
   display: flex;
   justify-content: space-between;
   gap: 15px;
 }
 .detail-field span {
-  color: #718078;
+  color: #6b7694;
   font-size: 13px;
 }
 .detail-field strong {
@@ -240,14 +325,14 @@
   margin-bottom: 25px;
 }
 .roster div {
-  background: #f4f8f5;
+  background: #f0f3fb;
   padding: 12px;
   border-radius: 8px;
   font-size: 13px;
 }
 .roster span {
   float: right;
-  color: #6c7b72;
+  color: #6b7694;
 }
 .detail-card > .primary-btn {
   display: inline-block;
@@ -255,6 +340,12 @@
   margin-top: 20px;
 }
 @media (max-width: 600px) {
+  .match-header {
+    padding: 16px;
+  }
+  .match-big-score {
+    font-size: 28px;
+  }
   .detail-grid,
   .roster {
     grid-template-columns: 1fr;
@@ -279,4 +370,27 @@
 }
 .scorers input {
   width: auto;
+}
+
+/* Touches FIFA : filet doré sur les cartes et titres */
+.list-heading h1,
+.form-heading h1,
+.detail-title h1 {
+  color: #0a2a6e;
+}
+.card-actions a {
+  color: #1b3a8a;
+}
+.primary-btn {
+  border-bottom: 3px solid #f2c94c;
+}
+.card-tag {
+  border: 1px solid #ecd58a;
+}
+.club-logo {
+  border-color: #ecd58a;
+}
+
+.player-card-body > .card-tag {
+  align-self: flex-start;
 }

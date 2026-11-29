@@ -11,12 +11,12 @@
 }
 
 .about-page h1 span {
-  color: #34734d;
+  color: #1b3a8a;
 }
 
 .about-page > p:not(.eyebrow) {
   max-width: 760px;
-  color: #68776e;
+  color: #6b7694;
   line-height: 1.9;
 }
 
@@ -29,13 +29,13 @@
 
 .about-pillars > div {
   background: white;
-  border: 1px solid #e4ece6;
+  border: 1px solid #dfe5f3;
   border-radius: 14px;
   padding: 24px;
 }
 
 .about-pillars b {
-  color: #4b9a68;
+  color: #b8932a;
 }
 
 .about-pillars h3 {
@@ -44,7 +44,7 @@
 
 .about-pillars p {
   font-size: 13px;
-  color: #718078;
+  color: #6b7694;
   line-height: 1.6;
 }
 
@@ -52,4 +52,11 @@
   .about-pillars {
     grid-template-columns: 1fr;
   }
+}
+
+.about-page h1 {
+  color: #0a2a6e;
+}
+.about-page h1 span {
+  color: #b8932a;
 }

@@ -69,7 +69,7 @@ export default function ClubForm() {
           <input name="city" value={form.city} onChange={change} required />
         </label>
         <label>
-          Logo (emoji)
+          Logo (emoji ou /images/clubs/nom.png)
           <input name="logo" value={form.logo} onChange={change} required />
         </label>
         <label>

@@ -1,5 +1,6 @@
 import { useSelector } from "react-redux";
 import { Link, useParams } from "react-router-dom";
+import ClubLogo from "../../components/ClubLogo/ClubLogo";
 
 export default function MatchDetail() {
   const { id } = useParams();
@@ -54,10 +55,18 @@ export default function MatchDetail() {
       </Link>
       <div className="detail-card">
         <p className="eyebrow">FIFA MANAGER / DÉTAIL</p>
-        <div className="detail-title">
-          <h1>
-            {home.name} vs {away.name}
-          </h1>
+        <div className="match-header">
+          <div className="match-team">
+            <ClubLogo club={home} size="large" />
+            <strong>{home.name}</strong>
+          </div>
+          <div className="match-big-score">
+            {upcoming ? "VS" : match.homeScore + " - " + match.awayScore}
+          </div>
+          <div className="match-team">
+            <ClubLogo club={away} size="large" />
+            <strong>{away.name}</strong>
+          </div>
         </div>
         <div className="detail-grid">
           {fields.map((f) => (

@@ -1,25 +1,38 @@
 import { Link } from "react-router-dom";
 import { useDispatch, useSelector } from "react-redux";
 import { deleteMatch } from "../../redux/actions";
+import ClubLogo from "../ClubLogo/ClubLogo";
 
 export default function MatchCard(props) {
   const dispatch = useDispatch();
   const clubs = useSelector((state) => state.clubs.clubs);
+  const home = clubs.find((c) => c.id === props.match.homeClubId);
+  const away = clubs.find((c) => c.id === props.match.awayClubId);
+  const played = props.match.status !== "À venir";
 
   return (
     <article className="entity-card">
       <span className="card-tag">{props.match.status}</span>
-      <h3>
-        {clubs.find((c) => c.id === props.match.homeClubId).name}{" "}
-        <span className="vs">VS</span>{" "}
-        {clubs.find((c) => c.id === props.match.awayClubId).name}
-      </h3>
-      {props.match.status === "Terminé" && (
-        <p>
-          {props.match.homeScore} - {props.match.awayScore}
-        </p>
-      )}
-      <p className="muted">
+      <div className="match-row">
+        <div className="match-team">
+          <ClubLogo club={home} size="medium" />
+          <strong>{home.name}</strong>
+        </div>
+        <div className="match-score">
+          {played ? (
+            <b>
+              {props.match.homeScore} - {props.match.awayScore}
+            </b>
+          ) : (
+            <b className="vs">VS</b>
+          )}
+        </div>
+        <div className="match-team">
+          <ClubLogo club={away} size="medium" />
+          <strong>{away.name}</strong>
+        </div>
+      </div>
+      <p className="muted center-text">
         {props.match.date} · {props.match.time}
       </p>
       <div className="card-actions">

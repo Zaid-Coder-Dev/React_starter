@@ -1,6 +1,7 @@
 import { useSelector } from "react-redux";
 import { Link, useParams } from "react-router-dom";
 import PlayerCard from "../../components/PlayerCard/PlayerCard";
+import ClubLogo from "../../components/ClubLogo/ClubLogo";
 
 export default function ClubDetail() {
   const { id } = useParams();
@@ -42,7 +43,7 @@ export default function ClubDetail() {
       <div className="detail-card">
         <p className="eyebrow">FIFA MANAGER / DÉTAIL</p>
         <div className="detail-title">
-          <span>{club.logo}</span>
+          <ClubLogo club={club} size="large" />
           <h1>{club.name}</h1>
         </div>
         <div className="detail-grid">

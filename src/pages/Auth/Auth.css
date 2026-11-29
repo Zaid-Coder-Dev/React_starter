@@ -5,7 +5,7 @@
   background: white;
 }
 .auth-visual {
-  background: radial-gradient(circle at 70% 30%, #1d6545, #071b16 65%);
+  background: radial-gradient(circle at 70% 30%, #1f4fb5, #06143d 65%);
   color: white;
   padding: 55px;
   position: relative;
@@ -20,7 +20,7 @@
   letter-spacing: 1px;
 }
 .auth-mark span {
-  color: #9ee6b2;
+  color: #f2c94c;
   margin-left: 5px;
 }
 .auth-visual > p {
@@ -59,7 +59,7 @@
   margin: 12px 0;
 }
 .auth-sub {
-  color: #758078;
+  color: #6b7694;
   margin-bottom: 30px;
 }
 .auth-panel form {
@@ -74,12 +74,12 @@
 }
 .auth-panel input {
   padding: 14px;
-  border: 1px solid #dce5df;
+  border: 1px solid #d5ddef;
   border-radius: 8px;
   font: inherit;
 }
 .auth-panel input:focus {
-  outline: 2px solid #9ee6b2;
+  outline: 2px solid #f2c94c;
   border-color: transparent;
 }
 .auth-panel .primary-btn {
@@ -88,11 +88,11 @@
 }
 .auth-switch {
   font-size: 13px;
-  color: #758078;
+  color: #6b7694;
   margin-top: 22px;
 }
 .auth-switch a {
-  color: #286442;
+  color: #1b3a8a;
   font-weight: 800;
 }
 .auth-error {

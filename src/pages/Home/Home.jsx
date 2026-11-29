@@ -1,5 +1,6 @@
 import { useSelector } from "react-redux";
 import { Link } from "react-router-dom";
+import ClubLogo from "../../components/ClubLogo/ClubLogo";
 import "./Home.css";
 
 export default function Home() {
@@ -9,6 +10,7 @@ export default function Home() {
   const matchs = useSelector((state) => state.matchs.matchs);
 
   const upcoming = matchs.filter((m) => m.status === "À venir");
+  const logos = clubs.filter((c) => c.logo.startsWith("/")).slice(0, 6);
 
   return (
     <main className="home-page">
@@ -27,7 +29,11 @@ export default function Home() {
             Explorer les championnats ↗
           </Link>
         </div>
-        <div className="hero-ball">⚽</div>
+        <div className="hero-logos">
+          {logos.map((c) => (
+            <ClubLogo key={c.id} club={c} size="large" />
+          ))}
+        </div>
       </section>
 
       <section className="stats-grid">
@@ -68,9 +74,21 @@ export default function Home() {
             .map((m) => (
               <div className="upcoming-row" key={m.id}>
                 <span>{m.date}</span>
-                <strong>{clubs.find((c) => c.id === m.homeClubId).name}</strong>
+                <strong className="team-cell">
+                  <ClubLogo
+                    club={clubs.find((c) => c.id === m.homeClubId)}
+                    size="small"
+                  />
+                  {clubs.find((c) => c.id === m.homeClubId).name}
+                </strong>
                 <b>VS</b>
-                <strong>{clubs.find((c) => c.id === m.awayClubId).name}</strong>
+                <strong className="team-cell">
+                  <ClubLogo
+                    club={clubs.find((c) => c.id === m.awayClubId)}
+                    size="small"
+                  />
+                  {clubs.find((c) => c.id === m.awayClubId).name}
+                </strong>
                 <small>À venir</small>
               </div>
             ))}

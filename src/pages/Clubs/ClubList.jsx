@@ -50,7 +50,6 @@ export default function ClubList() {
           <option value="0">Nombre de joueurs : tous</option>
           <option value="1">Au moins 1 joueur</option>
           <option value="2">Au moins 2 joueurs</option>
-          <option value="3">Au moins 3 joueurs</option>
         </select>
         <select value={order} onChange={(e) => setOrder(e.target.value)}>
           <option value="asc">Ordre croissant</option>

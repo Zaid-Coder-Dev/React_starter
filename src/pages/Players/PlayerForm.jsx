@@ -91,7 +91,7 @@ export default function PlayerForm() {
           />
         </label>
         <label>
-          Photo (emoji)
+          Photo (emoji ou /images/players/nom.jpg)
           <input name="photo" value={form.photo} onChange={change} required />
         </label>
         <label>

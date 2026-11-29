@@ -1,5 +1,6 @@
 import { useSelector } from "react-redux";
 import { Link, useParams } from "react-router-dom";
+import PlayerPhoto from "../../components/PlayerPhoto/PlayerPhoto";
 
 export default function PlayerDetail() {
   const { id } = useParams();
@@ -43,7 +44,7 @@ export default function PlayerDetail() {
       <div className="detail-card">
         <p className="eyebrow">FIFA MANAGER / DÉTAIL</p>
         <div className="detail-title">
-          <span>{player.photo}</span>
+          <PlayerPhoto player={player} size="large" />
           <h1>{player.name}</h1>
         </div>
         <div className="detail-grid">

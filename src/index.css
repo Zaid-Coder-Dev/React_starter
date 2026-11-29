@@ -4,9 +4,10 @@
 
 body {
   margin: 0;
-  background: #f5f8f6;
-  color: #10271c;
-  font-family: Arial, Helvetica, sans-serif;
+  background: linear-gradient(180deg, #e1e8f7 0, #eef2fa 320px);
+  min-height: 100vh;
+  color: #0c1a3d;
+  font-family: "Segoe UI", Roboto, Arial, Helvetica, sans-serif;
 }
 
 button,
@@ -22,7 +23,7 @@ a {
 .eyebrow {
   font-size: 11px;
   letter-spacing: 2px;
-  color: #6a9a7a;
+  color: #b8932a;
   font-weight: 900;
 }
 
@@ -34,13 +35,13 @@ a {
 .not-found h1 {
   font-size: 70px;
   margin: 0;
-  color: #34734d;
+  color: #1b3a8a;
 }
 
 .primary-btn {
   display: inline-block;
   border: 0;
-  background: #0b3023;
+  background: #0a2a6e;
   color: white;
   padding: 14px 18px;
   border-radius: 8px;
@@ -54,9 +55,17 @@ a {
   border: 0;
   background: none;
   padding: 0;
-  color: #376b4c;
+  color: #1b3a8a;
   font-weight: 800;
   font-size: 14px;
   cursor: pointer;
   text-decoration: none;
+}
+
+.primary-btn:hover {
+  background: #14409a;
+}
+
+.eyebrow {
+  color: #b8932a;
 }

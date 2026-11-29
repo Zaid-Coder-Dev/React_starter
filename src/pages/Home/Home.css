@@ -4,7 +4,7 @@
   padding: 0 24px;
 }
 .hero {
-  background: #0b3023;
+  background: radial-gradient(circle at 85% 20%, #1f4fb5, #0a2a6e 60%);
   color: white;
   border-radius: 20px;
   padding: 55px;
@@ -21,27 +21,33 @@
   margin: 14px 0;
 }
 .hero h1 span {
-  color: #9ee6b2;
+  color: #f2c94c;
 }
 .hero > div > p:not(.eyebrow) {
-  color: #c2d4ca;
+  color: #c9d6f2;
 }
 .hero-link {
   display: inline-block;
   margin-top: 16px;
-  color: #071b16;
-  background: #9ee6b2;
+  color: #06143d;
+  background: #f2c94c;
   padding: 13px 17px;
   border-radius: 7px;
   text-decoration: none;
   font-weight: 900;
   font-size: 13px;
 }
-.hero-ball {
-  font-size: 170px;
-  opacity: 0.8;
-  margin-right: 7%;
-  filter: drop-shadow(0 25px 20px #0005);
+.hero-logos {
+  display: grid;
+  grid-template-columns: repeat(3, auto);
+  gap: 14px;
+  margin-right: 3%;
+}
+.hero-logos .club-logo {
+  box-shadow: 0 12px 24px #0006;
+}
+.hero-logos .club-logo:nth-child(even) {
+  transform: translateY(18px);
 }
 .stats-grid {
   display: grid;
@@ -49,13 +55,18 @@
   gap: 16px;
   margin: 22px 0 55px;
 }
+.stat-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 28px #0a1f5c1a;
+}
 .stat-card {
+  transition: 0.2s;
   background: white;
-  border: 1px solid #e4ece6;
+  border: 1px solid #dfe5f3;
   border-radius: 13px;
   padding: 22px;
   text-decoration: none;
-  color: #10271c;
+  color: #0c1a3d;
   display: grid;
   gap: 8px;
 }
@@ -63,14 +74,14 @@
   font-size: 25px;
 }
 .stat-card small {
-  color: #758078;
+  color: #6b7694;
 }
 .stat-card strong {
   font-size: 34px;
 }
 .stat-card em {
   font-style: normal;
-  color: #34734d;
+  color: #1b3a8a;
   font-size: 12px;
   font-weight: 800;
 }
@@ -84,14 +95,14 @@
   margin: 5px 0;
 }
 .section-head > a {
-  color: #34734d;
+  color: #1b3a8a;
   text-decoration: none;
   font-weight: 800;
   font-size: 13px;
 }
 .upcoming-list {
   background: white;
-  border: 1px solid #e4ece6;
+  border: 1px solid #dfe5f3;
   border-radius: 13px;
   margin-top: 18px;
   overflow: hidden;
@@ -102,34 +113,46 @@
   align-items: center;
   gap: 12px;
   padding: 18px 22px;
-  border-bottom: 1px solid #edf1ee;
+  border-bottom: 1px solid #e8ecf6;
   font-size: 13px;
+}
+.team-cell {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.upcoming-row:hover {
+  background: #f4f7fd;
 }
 .upcoming-row:last-child {
   border: 0;
 }
 .upcoming-row > span,
 .upcoming-row > small {
-  color: #758078;
+  color: #6b7694;
 }
 .upcoming-row > b {
   text-align: center;
-  color: #8a9a90;
+  color: #8a94b0;
   font-size: 11px;
 }
 @media (max-width: 850px) {
   .stats-grid {
     grid-template-columns: repeat(2, 1fr);
   }
-  .hero-ball {
-    font-size: 110px;
+  .hero-logos {
+    grid-template-columns: repeat(2, auto);
+  }
+  .hero-logos .club-logo.large {
+    width: 80px;
+    height: 80px;
   }
 }
 @media (max-width: 600px) {
   .hero {
     padding: 30px 24px;
   }
-  .hero-ball {
+  .hero-logos {
     display: none;
   }
   .upcoming-row {
@@ -141,4 +164,22 @@
   .upcoming-row > small {
     display: none;
   }
+}
+
+/* Accueil version FIFA : fond bleu, titre blanc/or */
+.hero {
+  border-bottom: 5px solid #f2c94c;
+}
+.hero .eyebrow {
+  color: #f2c94c;
+}
+.stat-card strong {
+  color: #0a2a6e;
+}
+
+.hero-logos {
+  gap: 34px 14px;
+}
+.hero-logos .club-logo:nth-child(even) {
+  transform: translateY(12px);
 }
