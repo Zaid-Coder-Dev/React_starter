@@ -1,0 +1,36 @@
+.depense-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background: white;
+  padding: 14px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.depense-input {
+  padding: 10px;
+  font-size: 13px;
+  border: 1px solid #e2e5ee;
+  border-radius: 6px;
+  outline: none;
+}
+
+.depense-input:focus {
+  border-color: #6366f1;
+}
+
+.depense-button {
+  padding: 10px;
+  font-size: 13px;
+  font-weight: bold;
+  color: white;
+  background: #6366f1;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.depense-button:hover {
+  background: #4f46e5;
+}

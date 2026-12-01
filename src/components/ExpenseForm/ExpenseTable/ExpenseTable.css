@@ -1,0 +1,50 @@
+.depense-table-box {
+  background: white;
+  min-height: 280px;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.depense-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.depense-table th {
+  text-align: left;
+  padding: 12px;
+  background: #eef0fb;
+  font-weight: bold;
+}
+
+.depense-table td {
+  padding: 12px;
+}
+
+.depense-table th:nth-child(1),
+.depense-table td:nth-child(1) {
+  width: 35%;
+}
+
+.depense-table th:nth-child(2),
+.depense-table td:nth-child(2) {
+  width: 30%;
+}
+
+.depense-delete {
+  width: 100%;
+  padding: 8px;
+  font-size: 13px;
+  font-weight: bold;
+  color: white;
+  background: #ef4444;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.depense-delete:hover {
+  background: #dc2626;
+}

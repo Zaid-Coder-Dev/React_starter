@@ -1,0 +1,36 @@
+.budget-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background: white;
+  padding: 14px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.budget-input {
+  padding: 10px;
+  font-size: 13px;
+  border: 1px solid #e2e5ee;
+  border-radius: 6px;
+  outline: none;
+}
+
+.budget-input:focus {
+  border-color: #6366f1;
+}
+
+.budget-button {
+  padding: 10px;
+  font-size: 13px;
+  font-weight: bold;
+  color: white;
+  background: #6366f1;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.budget-button:hover {
+  background: #4f46e5;
+}

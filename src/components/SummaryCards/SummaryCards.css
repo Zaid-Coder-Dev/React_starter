@@ -1,0 +1,49 @@
+.summary-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.summary-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  padding: 18px 10px;
+  border-radius: 14px;
+  color: white;
+  font-weight: bold;
+  font-size: 15px;
+  text-align: center;
+}
+
+/* Budget */
+.summary-budget {
+  background: #6f74ff;
+  border: 5px solid #8b3cf7;
+}
+
+/* Dépenses */
+.summary-depenses {
+  background: #fb923c;
+  border: 5px solid #ea580c;
+}
+
+/* Écart : vert si >= 0 */
+.summary-ecart-positif {
+  background: #5cf69e;
+  border: 5px solid #29e379;
+}
+
+/* Écart : rouge si < 0 */
+.summary-ecart-negatif {
+  background: #ef4444;
+  border: 5px solid #be123c;
+}
+
+@media (max-width: 600px) {
+  .summary-cards {
+    grid-template-columns: 1fr;
+  }
+}

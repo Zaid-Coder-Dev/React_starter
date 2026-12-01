@@ -1,0 +1,11 @@
+.header {
+  text-align: center;
+  padding: 10px 0 20px;
+}
+
+.header-title {
+  font-size: 28px;
+  font-weight: bold;
+  color: #4f46e5;
+  letter-spacing: 1px;
+}
