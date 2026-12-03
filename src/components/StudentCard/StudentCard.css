@@ -1,0 +1,100 @@
+.student-card {
+  padding: 10px 12px;
+  background: #f6ecd2;
+  border-left: 4px solid #999;
+  border-radius: 6px;
+}
+
+.student-card-name {
+  font-size: 11px;
+}
+
+.student-card-house {
+  display: inline-block;
+  margin: 4px 0;
+  padding: 2px 8px;
+  font-size: 8px;
+  font-weight: bold;
+  color: white;
+  border-radius: 10px;
+}
+
+.student-card-year {
+  font-size: 8px;
+  color: #7a6444;
+}
+
+.student-card-points {
+  margin: 2px 0 6px;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.student-card-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.student-card-btn {
+  padding: 3px 7px;
+  font-size: 8px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.btn-plus {
+  color: white;
+  background: #2f7a3e;
+  border: 1px solid #2f7a3e;
+}
+
+.btn-minus {
+  color: white;
+  background: #b3261e;
+  border: 1px solid #b3261e;
+}
+
+.btn-light {
+  color: #3b2a1a;
+  background: #fbf5e6;
+  border: 1px solid #c9b88c;
+}
+
+.btn-plus:hover,
+.btn-minus:hover {
+  opacity: 0.85;
+}
+
+.btn-light:hover {
+  background: #efe2bf;
+}
+
+/* ----- Couleurs des maisons ----- */
+.student-card.house-gryffondor {
+  border-left-color: #7f1d1d;
+}
+.student-card.house-serpentard {
+  border-left-color: #1a5c3a;
+}
+.student-card.house-serdaigle {
+  border-left-color: #1e2a5a;
+}
+.student-card.house-poufsouffle {
+  border-left-color: #e0a800;
+}
+
+.student-card-house.house-gryffondor {
+  background: #7f1d1d;
+}
+.student-card-house.house-serpentard {
+  background: #1a5c3a;
+}
+.student-card-house.house-serdaigle {
+  background: #1e2a5a;
+}
+.student-card-house.house-poufsouffle {
+  background: #3b2a1a;
+  color: #f5d98b;
+}

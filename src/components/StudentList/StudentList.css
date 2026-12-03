@@ -1,0 +1,36 @@
+.student-list {
+  padding: 14px;
+  background: #fbf5e6;
+  border: 1px solid #e0d2b0;
+  border-radius: 10px;
+}
+
+.student-list-title {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding-bottom: 6px;
+  margin-bottom: 12px;
+  font-size: 13px;
+  border-bottom: 1px dashed #c9b88c;
+}
+
+.student-list-count {
+  padding: 1px 6px;
+  font-size: 9px;
+  color: white;
+  background: #3b2a1a;
+  border-radius: 10px;
+}
+
+.student-list-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+@media (max-width: 600px) {
+  .student-list-grid {
+    grid-template-columns: 1fr;
+  }
+}

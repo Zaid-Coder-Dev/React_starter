@@ -1,0 +1,63 @@
+.stats {
+  padding: 14px;
+  background: #fbf5e6;
+  border: 1px solid #e0d2b0;
+  border-radius: 10px;
+  font-size: 9px;
+}
+
+.stats-title {
+  padding-bottom: 6px;
+  margin-bottom: 6px;
+  font-size: 13px;
+  border-bottom: 1px dashed #c9b88c;
+}
+
+.stats-subtitle {
+  margin: 12px 0 4px;
+  font-size: 10px;
+}
+
+.stats-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 5px 0;
+  border-bottom: 1px dashed #e0d2b0;
+}
+
+.stats-rank {
+  display: grid;
+  grid-template-columns: 60px 1fr 24px;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 0;
+}
+
+.stats-rank-track {
+  height: 6px;
+  background: #efe2bf;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.stats-rank-bar {
+  height: 100%;
+  border-radius: 4px;
+}
+
+.stats-rank-points {
+  text-align: right;
+}
+
+.stats-rank-bar.house-gryffondor {
+  background: #7f1d1d;
+}
+.stats-rank-bar.house-serpentard {
+  background: #1a5c3a;
+}
+.stats-rank-bar.house-serdaigle {
+  background: #1e2a5a;
+}
+.stats-rank-bar.house-poufsouffle {
+  background: #e0a800;
+}
