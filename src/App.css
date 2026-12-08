@@ -9,13 +9,16 @@
   --muted: #7a6444;
   --hover: #efe2bf;
   --badge: #3b2a1a;
+  --line: #e0d2b0;
+  --indigo: #6b4423;
+  --indigo-deep: #3b2a1a;
+  --coral: #c0623a;
 
   min-height: 100vh;
   padding: 16px;
   background: var(--bg);
   color: var(--text);
 }
-
 
 .app[data-theme="dark"] {
   --bg: #1a1410;
@@ -28,10 +31,10 @@
   --muted: #bba98a;
   --hover: #4a3b2c;
   --badge: #6b4423;
+  --line: #4a3b2c;
 }
 
-
-.app-layout {
+.app_layout {
   max-width: 1200px;
   margin: 16px auto 0;
   display: grid;
@@ -40,14 +43,14 @@
   align-items: start;
 }
 
-.app-middle {
+.app_middle {
   display: flex;
   flex-direction: column;
   gap: 16px;
 }
 
 @media (max-width: 1000px) {
-  .app-layout {
+  .app_layout {
     grid-template-columns: 1fr;
   }
 }

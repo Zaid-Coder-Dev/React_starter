@@ -1,76 +1,45 @@
 import { useSelector } from "react-redux";
-import { houses } from "../../houses";
+import StatsSummary from "../StatsSummary/StatsSummary";
+import HouseCount from "../HouseCount/HouseCount";
+import HouseRanking from "../HouseRanking/HouseRanking";
 import "./HogwartsStatistics.css";
 
 function HogwartsStatistics() {
-  const students = useSelector((state) => state.students);
+  let students = useSelector((state) => state.students);
+  let houses = ["Gryffondor", "Serpentard", "Serdaigle", "Poufsouffle"];
 
-  const totalStudents = students.length;
-  const totalPoints = students.reduce((sum, s) => sum + s.points, 0);
-
+  let totalStudents = students.length;
+  let totalPoints = 0;
   let topStudent = null;
-  students.forEach((s) => {
-    if (topStudent === null || s.points > topStudent.points) {
-      topStudent = s;
+  for (let i = 0; i < students.length; i++) {
+    totalPoints = totalPoints + students[i].points;
+    if (topStudent === null || students[i].points > topStudent.points) {
+      topStudent = students[i];
     }
-  });
+  }
 
-  const houseStats = houses
+  let houseStats = houses
     .map((house) => {
-      const houseStudents = students.filter((s) => s.house === house);
+      let houseStudents = students.filter((s) => s.house === house);
       return {
         name: house,
         count: houseStudents.length,
         points: houseStudents.reduce((sum, s) => sum + s.points, 0),
-        className: "house-" + house.toLowerCase(),
       };
     })
     .sort((a, b) => b.points - a.points);
 
-  const maxPoints = houseStats[0].points;
-
   return (
     <section className="stats">
-      <h2 className="stats-title">Tableau de bord</h2>
+      <h2 className="stats_title">Tableau de bord</h2>
 
-      <div className="stats-row">
-        <span>Élèves inscrits</span>
-        <strong>{totalStudents}</strong>
-      </div>
-      <div className="stats-row">
-        <span>Points cumulés</span>
-        <strong>{totalPoints}</strong>
-      </div>
-      <div className="stats-row">
-        <span>Élève en tête</span>
-        <strong>
-          {topStudent ? topStudent.name + " (" + topStudent.points + ")" : "-"}
-        </strong>
-      </div>
-
-      <h3 className="stats-subtitle">Élèves par maison</h3>
-      {houseStats.map((house) => (
-        <div className="stats-row" key={house.name}>
-          <span>{house.name}</span>
-          <strong>{house.count}</strong>
-        </div>
-      ))}
-
-      <h3 className="stats-subtitle">Classement des maisons</h3>
-      {houseStats.map((house) => (
-        <div className="stats-rank" key={house.name}>
-          <span className="stats-rank-name">{house.name}</span>
-          <div className="stats-rank-track">
-            <div
-              className={"stats-rank-bar " + house.className}
-              style={{
-                width: maxPoints > 0 ? (house.points / maxPoints) * 100 + "%" : "0%",
-              }}
-            ></div>
-          </div>
-          <strong className="stats-rank-points">{house.points}</strong>
-        </div>
-      ))}
+      <StatsSummary
+        totalStudents={totalStudents}
+        totalPoints={totalPoints}
+        topStudent={topStudent}
+      />
+      <HouseCount houseStats={houseStats} />
+      <HouseRanking houseStats={houseStats} />
     </section>
   );
 }

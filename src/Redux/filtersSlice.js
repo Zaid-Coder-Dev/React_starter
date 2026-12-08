@@ -9,9 +9,7 @@ const initialState = {
 
 const filtersSlice = createSlice({
   name: "filters",
-  
   initialState,
-  
   reducers: {
     setHouseFilter: (state, action) => {
       state.selectedHouse = action.payload;

@@ -1,0 +1,39 @@
+.student_card_name {
+  font-size: 11px;
+}
+
+.student_card_house {
+  display: inline-block;
+  margin: 4px 0;
+  padding: 2px 8px;
+  font-size: 8px;
+  font-weight: bold;
+  color: white;
+  border-radius: 10px;
+}
+
+.student_card_year {
+  font-size: 8px;
+  color: var(--muted);
+}
+
+.student_card_points {
+  margin: 2px 0 6px;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.student_card_house.house_gryffondor {
+  background: #7f1d1d;
+}
+.student_card_house.house_serpentard {
+  background: #1a5c3a;
+}
+.student_card_house.house_serdaigle {
+  background: #1e2a5a;
+}
+.student_card_house.house_poufsouffle {
+  background: #3b2a1a;
+  color: #f5d98b;
+}

@@ -1,4 +1,4 @@
-.student-form {
+.student_form {
   display: flex;
   flex-direction: column;
   gap: 6px;
@@ -9,19 +9,19 @@
   border-radius: 10px;
 }
 
-.student-form-title {
+.student_form_title {
   padding-bottom: 6px;
   margin-bottom: 6px;
   font-size: 13px;
   border-bottom: 1px dashed var(--dashed);
 }
 
-.student-form-label {
+.student_form_label {
   font-size: 10px;
   color: var(--muted);
 }
 
-.student-form-input {
+.student_form_input {
   padding: 7px;
   font-size: 11px;
   color: var(--text);
@@ -31,11 +31,11 @@
   outline: none;
 }
 
-.student-form-input:focus {
+.student_form_input:focus {
   border-color: #6b4423;
 }
 
-.student-form-button {
+.student_form_button {
   align-self: flex-start;
   margin-top: 6px;
   padding: 6px 16px;
@@ -48,11 +48,11 @@
   cursor: pointer;
 }
 
-.student-form-button:hover {
+.student_form_button:hover {
   background: #4f3119;
 }
 
-.student-form-error {
+.student_form_error {
   font-size: 10px;
   color: #dc2626;
 }

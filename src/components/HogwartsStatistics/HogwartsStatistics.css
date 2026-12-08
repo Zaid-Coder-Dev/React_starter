@@ -6,58 +6,20 @@
   font-size: 9px;
 }
 
-.stats-title {
+.stats_title {
   padding-bottom: 6px;
   margin-bottom: 6px;
   font-size: 13px;
   border-bottom: 1px dashed var(--dashed);
 }
-
-.stats-subtitle {
+.stats_subtitle {
   margin: 12px 0 4px;
   font-size: 10px;
 }
 
-.stats-row {
+.stats_row {
   display: flex;
   justify-content: space-between;
   padding: 5px 0;
   border-bottom: 1px dashed var(--card-border);
-}
-
-.stats-rank {
-  display: grid;
-  grid-template-columns: 60px 1fr 24px;
-  align-items: center;
-  gap: 6px;
-  padding: 3px 0;
-}
-
-.stats-rank-track {
-  height: 6px;
-  background: var(--hover);
-  border-radius: 4px;
-  overflow: hidden;
-}
-
-.stats-rank-bar {
-  height: 100%;
-  border-radius: 4px;
-}
-
-.stats-rank-points {
-  text-align: right;
-}
-
-.stats-rank-bar.house-gryffondor {
-  background: #7f1d1d;
-}
-.stats-rank-bar.house-serpentard {
-  background: #1a5c3a;
-}
-.stats-rank-bar.house-serdaigle {
-  background: #1e2a5a;
-}
-.stats-rank-bar.house-poufsouffle {
-  background: #e0a800;
 }

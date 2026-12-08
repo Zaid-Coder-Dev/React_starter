@@ -1,4 +1,4 @@
-.house-filter {
+.house_filter {
   display: flex;
   flex-direction: column;
   gap: 8px;
@@ -8,13 +8,13 @@
   border-radius: 10px;
 }
 
-.house-filter-title {
+.house_filter_title {
   padding-bottom: 6px;
   font-size: 13px;
   border-bottom: 1px dashed var(--dashed);
 }
 
-.house-filter-input {
+.house_filter_input {
   padding: 7px;
   font-size: 11px;
   color: var(--text);
@@ -24,18 +24,18 @@
   outline: none;
 }
 
-.house-filter-input:focus {
+.house_filter_input:focus {
   border-color: #6b4423;
 }
 
-.house-filter-sort {
+.house_filter_sort {
   display: grid;
   grid-template-columns: auto 1fr 1fr;
   align-items: center;
   gap: 8px;
 }
 
-.house-filter-sort-label {
+.house_filter_sort_label {
   font-size: 10px;
   color: var(--muted);
 }

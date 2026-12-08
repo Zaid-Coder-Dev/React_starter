@@ -1,0 +1,24 @@
+.house_ranking_row {
+  display: grid;
+  grid-template-columns: 60px 1fr 24px;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 0;
+}
+
+.house_ranking_points {
+  text-align: right;
+}
+
+.house_ranking_row.house_gryffondor {
+  --indigo: #7f1d1d;
+}
+.house_ranking_row.house_serpentard {
+  --indigo: #1a5c3a;
+}
+.house_ranking_row.house_serdaigle {
+  --indigo: #1e2a5a;
+}
+.house_ranking_row.house_poufsouffle {
+  --indigo: #e0a800;
+}

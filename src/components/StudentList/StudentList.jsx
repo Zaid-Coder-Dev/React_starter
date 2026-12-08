@@ -3,10 +3,10 @@ import StudentCard from "../StudentCard/StudentCard";
 import "./StudentList.css";
 
 function StudentList() {
-  const students = useSelector((state) => state.students);
-  const filters = useSelector((state) => state.filters);
+  let students = useSelector((state) => state.students);
+  let filters = useSelector((state) => state.filters);
 
-  const visibleStudents = students
+  let visibleStudents = students
     .filter(
       (student) =>
         filters.selectedHouse === "ALL" || student.house === filters.selectedHouse
@@ -26,16 +26,16 @@ function StudentList() {
   });
 
   return (
-    <section className="student-list">
-      <h2 className="student-list-title">
+    <section className="student_list">
+      <h2 className="student_list_title">
         Liste des élèves
-        <span className="student-list-count">{visibleStudents.length}</span>
+        <span className="student_list_count">{visibleStudents.length}</span>
       </h2>
 
       {visibleStudents.length === 0 ? (
-        <p className="student-list-empty">Aucun élève trouvé.</p>
+        <p className="student_list_empty">Aucun élève trouvé.</p>
       ) : (
-        <div className="student-list-grid">
+        <div className="student_list_grid">
           {visibleStudents.map((student) => (
             <StudentCard key={student.id} student={student} />
           ))}

@@ -10,19 +10,19 @@
   border-radius: 10px;
 }
 
-.header-title {
+.header_title {
   font-size: 22px;
   color: #f5d98b;
 }
 
-.header-subtitle {
+.header_subtitle {
   margin-top: 4px;
   font-size: 11px;
   font-style: italic;
   color: #e0b84c;
 }
 
-.header-theme {
+.header_theme {
   padding: 7px 12px;
   font-size: 11px;
   color: #f5d98b;
@@ -32,6 +32,6 @@
   cursor: pointer;
 }
 
-.header-theme:hover {
+.header_theme:hover {
   background: rgba(245, 217, 139, 0.15);
 }

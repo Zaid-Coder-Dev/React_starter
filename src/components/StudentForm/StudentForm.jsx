@@ -5,18 +5,18 @@ import {
   setFormErrors,
   resetForm,
 } from "../../Redux/formSlice";
-import { houses } from "../../houses";
 import "./StudentForm.css";
 
 function StudentForm() {
-  const dispatch = useDispatch();
-  const form = useSelector((state) => state.form);
+  let dispatch = useDispatch();
+  let form = useSelector((state) => state.form);
+  let houses = ["Gryffondor", "Serpentard", "Serdaigle", "Poufsouffle"];
 
-  const handleChange = (e) => {
+  let handleChange = (e) => {
     dispatch(updateFormField({ field: e.target.name, value: e.target.value }));
   };
 
-  const handleSubmit = (e) => {
+  let handleSubmit = (e) => {
     e.preventDefault();
 
     if (form.name.trim() === "") {
@@ -36,12 +36,12 @@ function StudentForm() {
   };
 
   return (
-    <form className="student-form" onSubmit={handleSubmit}>
-      <h2 className="student-form-title">Ajouter un élève</h2>
+    <form className="student_form" onSubmit={handleSubmit}>
+      <h2 className="student_form_title">Ajouter un élève</h2>
 
-      <label className="student-form-label">Nom complet</label>
+      <label className="student_form_label">Nom complet</label>
       <input
-        className="student-form-input"
+        className="student_form_input"
         type="text"
         name="name"
         placeholder="Ex : Ginny Weasley"
@@ -49,12 +49,12 @@ function StudentForm() {
         onChange={handleChange}
       />
       {form.errors.name && (
-        <p className="student-form-error">{form.errors.name}</p>
+        <p className="student_form_error">{form.errors.name}</p>
       )}
 
-      <label className="student-form-label">Maison</label>
+      <label className="student_form_label">Maison</label>
       <select
-        className="student-form-input"
+        className="student_form_input"
         name="house"
         value={form.house}
         onChange={handleChange}
@@ -66,9 +66,9 @@ function StudentForm() {
         ))}
       </select>
 
-      <label className="student-form-label">Année d'étude (1 à 7)</label>
+      <label className="student_form_label">Année d'étude (1 à 7)</label>
       <select
-        className="student-form-input"
+        className="student_form_input"
         name="year"
         value={form.year}
         onChange={handleChange}
@@ -80,7 +80,7 @@ function StudentForm() {
         ))}
       </select>
 
-      <button className="student-form-button" type="submit">
+      <button className="student_form_button" type="submit">
         Ajouter
       </button>
     </form>

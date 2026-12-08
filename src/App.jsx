@@ -7,9 +7,9 @@ import HogwartsStatistics from "./components/HogwartsStatistics/HogwartsStatisti
 import "./App.css";
 
 function App() {
-  const [theme, setTheme] = useState("light");
+  let [theme, setTheme] = useState("light");
 
-  const toggleTheme = () => {
+  let toggleTheme = () => {
     setTheme(theme === "light" ? "dark" : "light");
   };
 
@@ -17,17 +17,17 @@ function App() {
     <div className="app" data-theme={theme}>
       <Header theme={theme} onToggleTheme={toggleTheme} />
 
-      <div className="app-layout">
-        <aside className="app-left">
+      <div className="app_layout">
+        <aside className="app_left">
           <StudentForm />
         </aside>
 
-        <main className="app-middle">
+        <main className="app_middle">
           <HouseFilter />
           <StudentList />
         </main>
 
-        <aside className="app-right">
+        <aside className="app_right">
           <HogwartsStatistics />
         </aside>
       </div>
